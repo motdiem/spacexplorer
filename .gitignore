@@ -1,0 +1,9 @@
+bin/
+obj/
+.claude/
+publish/
+publish-standalone/
+*.user
+.vs/
+*.suo
+*.userprefs

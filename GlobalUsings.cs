@@ -1,0 +1,22 @@
+// Disambiguate WPF vs WinForms types (both are included for FolderBrowserDialog)
+global using Application      = System.Windows.Application;
+global using Button           = System.Windows.Controls.Button;
+global using Pen              = System.Windows.Media.Pen;
+global using WpfFlowDirection = System.Windows.FlowDirection;
+global using Color           = System.Windows.Media.Color;
+global using Point           = System.Windows.Point;
+global using MouseEventArgs  = System.Windows.Input.MouseEventArgs;
+global using KeyEventArgs    = System.Windows.Input.KeyEventArgs;
+global using ToolTip         = System.Windows.Controls.ToolTip;
+global using Brushes         = System.Windows.Media.Brushes;
+global using Brush           = System.Windows.Media.Brush;
+global using SolidColorBrush = System.Windows.Media.SolidColorBrush;
+global using FontFamily      = System.Windows.Media.FontFamily;
+global using FontStyles      = System.Windows.FontStyles;
+global using FontWeights     = System.Windows.FontWeights;
+global using FontStretches   = System.Windows.FontStretches;
+global using Clipboard       = System.Windows.Clipboard;
+global using MessageBox      = System.Windows.MessageBox;
+global using MessageBoxButton = System.Windows.MessageBoxButton;
+global using MessageBoxImage  = System.Windows.MessageBoxImage;
+global using MessageBoxResult = System.Windows.MessageBoxResult;

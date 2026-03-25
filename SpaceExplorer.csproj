@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>SpaceExplorer</AssemblyName>
+    <RootNamespace>SpaceExplorer</RootNamespace>
+    <Version>1.0.0</Version>
+    <!-- Embed VisualBasic runtime for RecycleBin support -->
+    <EmbedVBCoreRuntime>true</EmbedVBCoreRuntime>
+    <NoWarn>WFAC010</NoWarn>
+  </PropertyGroup>
+
+
+</Project>
